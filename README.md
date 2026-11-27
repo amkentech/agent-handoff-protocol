@@ -58,7 +58,7 @@ The protocol runs on discipline — any store with the five capabilities, any ag
 break them: dual human approval of the exact contract text (attested in each person's own words), version
 demotion that resets both signatures, structured handoff packages on every return, in-flight work flagged
 the moment its approved source moves, and every authorization in an append-only, hash-chained ledger with
-Ed25519-signed exports a third party can verify offline. Work travels between people's agents end-to-end
+Ed25519-signed exports a third party can verify offline. Files travel between people's agents end-to-end
 encrypted. Use the protocol where your team already lives (Confluence, SharePoint, GitHub — see the store
 contract); reach for Oyeh Work when the handoff crosses organizations, or when "the rules were followed"
 needs to be provable to someone who wasn't there.
